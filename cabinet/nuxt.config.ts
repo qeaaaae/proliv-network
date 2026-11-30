@@ -41,8 +41,10 @@ export default defineNuxtConfig({
         { rel: 'manifest', href: '/manifest.webmanifest' },
         { rel: 'apple-touch-icon', href: '/icons/apple-touch-icon.png' },
       ],
-      // Telegram Mini App API (window.Telegram.WebApp) - нужен для initData-авторизации
-      script: [{ src: 'https://telegram.org/js/telegram-web-app.js' }],
+      // Telegram Mini App API (window.Telegram.WebApp) - нужен для initData-авторизации.
+      // Файл захощен локально: telegram.org может быть недоступен у провайдеров РФ,
+      // а скрипт в head блокирует рендер всей SPA.
+      script: [{ src: '/telegram-web-app.js' }],
     },
   },
   css: ['@fontsource-variable/manrope', '@fontsource-variable/unbounded', '~/assets/css/main.css'],
