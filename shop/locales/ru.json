@@ -1624,7 +1624,7 @@
   "payment_provider_rollypay_subscription_webapp_label": "Подписка через СБП",
   "payment_provider_rollypay_subscription_telegram_label": "Оформить подписку через СБП",
   "tariff_premium_name_default": "Premium-серверы",
-  "subscription_purchase_description_default": "🛡 <b>Proliv Network</b> — быстрый приватный VPN без лишних слов\n\n⚡️ <b>6 локаций</b> с портом до 10 Гбит/с — Эстония, Великобритания, Германия, Финляндия, Нидерланды, Казахстан\n📱 <b>Устройства без лимита</b> + резервный LTE-доступ\n♾ <b>500 ГБ</b> трафика в месяц — остаток до 150 ГБ переносится на следующий\n🔒 Белые списки и стабильный доступ к нужным сервисам\n\nПодключение от <b>179 ₽</b> — выберите срок ниже.",
+  "subscription_purchase_description_default": "🛡 <b>Proliv Network</b> — быстрый приватный VPN без лишних слов\n\n⚡️ <b>3 локации</b> с портом до 10 Гбит/с — Эстония, Германия, Нидерланды\n📱 <b>Устройства без лимита</b> + резервный LTE-доступ (150 ГБ/мес)\n♾ <b>Безлимитный трафик</b> на обычных локациях\n🔒 Белые списки и стабильный доступ к нужным сервисам\n\nПодключение от <b>99 ₽</b> — выберите срок ниже.",
   "wa_settings_link_telegram_action": "Привязать телеграм",
   "wa_settings_link_email_action": "Привязать почту",
   "wa_security_title": "Безопасность",

@@ -9,17 +9,16 @@
         "en": "Proliv Network"
       },
       "descriptions": {
-        "ru": "500 ГБ/мес, до 150 ГБ остатка переносится на следующий месяц, устройства без лимита. Локации: UK, Эстония, Германия, Финляндия, Нидерланды, Казахстан.",
-        "en": "500 GB/mo, up to 150 GB rollover, unlimited devices. Locations: UK, Estonia, Germany, Finland, Netherlands, Kazakhstan."
+        "ru": "Обычные локации без лимита трафика, LTE-доступ: 150 ГБ/мес, устройства без лимита. Локации: Эстония, Германия, Нидерланды.",
+        "en": "Regular locations with unlimited traffic, LTE access: 150 GB/mo, unlimited devices. Locations: Estonia, Germany, Netherlands."
       },
       "squad_uuids": [
         "2b5f5dcd-0099-4f51-bc26-0ba04c240d63"
       ],
       "billing_model": "period",
-      "monthly_gb": 500,
+      "monthly_gb": 150,
       "traffic_limit_strategy": "MONTH_ROLLING",
-      "traffic_rollover": true,
-      "traffic_rollover_cap_gb": 150,
+      "traffic_rollover": false,
       "topup_packages": {
         "rub": [
           {
@@ -42,10 +41,10 @@
         }
       },
       "prices_rub": {
-        "30": 179,
-        "90": 499,
-        "180": 949,
-        "365": 1799
+        "30": 99,
+        "90": 279,
+        "180": 549,
+        "365": 990
       },
       "enabled_periods": [
         30,

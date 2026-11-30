@@ -1624,7 +1624,7 @@
   "payment_provider_rollypay_subscription_webapp_label": "SBP subscription",
   "payment_provider_rollypay_subscription_telegram_label": "Subscribe via SBP",
   "tariff_premium_name_default": "Premium servers",
-  "subscription_purchase_description_default": "🛡 <b>Proliv Network</b> — fast private VPN, no nonsense\n\n⚡️ <b>6 locations</b> on ports up to 10 Gbit/s — Estonia, UK, Germany, Finland, Netherlands, Kazakhstan\n📱 <b>Unlimited devices</b> + backup LTE access\n♾ <b>500 GB</b> of traffic per month — up to 150 GB rolls over\n🔒 Whitelists and stable access to the services you need\n\nFrom <b>179 RUB</b> — pick a period below.",
+  "subscription_purchase_description_default": "🛡 <b>Proliv Network</b> — fast private VPN, no nonsense\n\n⚡️ <b>3 locations</b> on ports up to 10 Gbit/s — Estonia, Germany, Netherlands\n📱 <b>Unlimited devices</b> + backup LTE access (150 GB/mo)\n♾ <b>Unlimited traffic</b> on regular locations\n🔒 Whitelists and stable access to the services you need\n\nFrom <b>99 RUB</b> — pick a period below.",
   "wa_settings_link_telegram_action": "Link Telegram",
   "wa_settings_link_email_action": "Link email",
   "wa_security_title": "Security",

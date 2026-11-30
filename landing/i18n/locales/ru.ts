@@ -1,7 +1,7 @@
 export default {
   seo: {
     title: 'Proliv Network - быстрый приватный VPN с LTE-доступом',
-    description: 'VPN-сервис: шесть локаций с портами до 10 Гбит/с и безлимитным трафиком, три резервных LTE-доступа и устройства без лимита. Подключение от 179 ₽.',
+    description: 'VPN-сервис: три локации с портами до 10 Гбит/с и безлимитным трафиком, LTE-доступ и устройства без лимита. Подключение от 99 ₽.',
     imageAlt: 'Баннер Proliv Network с адресом proliv-network.xyz'
   },
   brand: {
@@ -29,32 +29,25 @@ export default {
       trialLabel: 'бесплатно',
       trafficValue: '∞',
       trafficLabel: 'на обычных локациях, для LTE — 150 ГБ в месяц',
-      countriesValue: '6 стран',
+      countriesValue: '3 страны',
       countriesLabel: 'порты до 10 Гбит⁠/⁠с'
     }
   },
   locations: {
-    titleBefore: 'Шесть локаций',
+    titleBefore: 'Три локации',
     titleAccent: 'Порт 10 Гбит⁠/⁠с',
     titleAfter: 'на европейских',
     lead: 'Все локации входят в тариф. Переключайтесь между ними в приложении',
     port: '10 Гбит⁠/⁠с',
-    portKz: '200 Мбит⁠/⁠с',
     items: {
       germany: 'Германия',
       estonia: 'Эстония',
-      finland: 'Финляндия',
-      unitedKingdom: 'Великобритания',
-      netherlands: 'Нидерланды',
-      kazakhstan: 'Казахстан'
+      netherlands: 'Нидерланды'
     },
     cities: {
       germany: 'Франкфурт',
       estonia: 'Таллин',
-      finland: 'Хельсинки',
-      unitedKingdom: 'Лондон',
-      netherlands: 'Амстердам',
-      kazakhstan: 'Актау'
+      netherlands: 'Амстердам'
     }
   },
   lte: {
@@ -62,7 +55,7 @@ export default {
     titleAfter: 'когда режут мобильный интернет',
     lead: 'Когда мобильный интернет ограничен, резервное LTE-⁠подключение продолжает работать',
     points: {
-      servers: 'Три LTE-⁠доступа в тарифе',
+      servers: 'Резервный LTE-⁠доступ в тарифе',
       switch: 'Включается в приложении как обычная локация'
     },
     status: {
@@ -113,10 +106,10 @@ export default {
       trafficLabel: 'на обычных локациях, для LTE — 150 ГБ в месяц',
       devicesValue: '∞',
       devicesLabel: 'устройств без лимита',
-      locationsValue: '6',
-      locationsLabel: 'локаций',
-      lteValue: '3',
-      lteLabel: 'LTE-доступа'
+      locationsValue: '3',
+      locationsLabel: 'локации',
+      lteValue: '1',
+      lteLabel: 'LTE-доступ'
     },
     addons: {
       trafficTitle: 'Дополнительный трафик для LTE',
@@ -174,7 +167,7 @@ export default {
       },
       locations: {
         question: 'Можно ли менять страну?',
-        answer: 'Да. Все шесть локаций и три резервных LTE-⁠доступа входят в тариф, переключайтесь между ними в приложении'
+        answer: 'Да. Все три локации и LTE-⁠доступ входят в тариф, переключайтесь между ними в приложении'
       },
       payment: {
         question: 'Как оплатить?',
@@ -203,8 +196,8 @@ export default {
     benefitsLead: 'Один тариф: безлимитный трафик на обычных локациях, 150 ГБ в месяц для LTE, устройства без лимита',
     benefits: {
       locations: {
-        title: 'Шесть стран',
-        text: 'Великобритания, Германия, Эстония, Финляндия, Нидерланды и Казахстан. Порт до 10 Гбит/с'
+        title: 'Три страны',
+        text: 'Эстония, Германия и Нидерланды. Порт до 10 Гбит/с'
       },
       lte: {
         title: 'LTE-⁠доступ',
