@@ -25,20 +25,14 @@ TIMEOUT = 5
 
 # kind=location -> TCP check; kind=service -> HTTP check
 TARGETS = [
-    {"id": "ee", "kind": "location", "group": "locations", "name": "Эстония Резерв · Таллин",
-     "flag": "ee", "host": "31.76.70.98", "port": 443},
     {"id": "ee2", "kind": "location", "group": "locations", "name": "Эстония · Таллин",
      "flag": "ee", "host": "163.245.52.213", "port": 443},
-    {"id": "uk", "kind": "location", "group": "locations", "name": "Великобритания · Лондон",
-     "flag": "gb", "host": "31.76.60.63", "port": 443},
     {"id": "de", "kind": "location", "group": "locations", "name": "Германия · Франкфурт",
      "flag": "de", "host": "13.143.192.49", "port": 443},
-    {"id": "fi", "kind": "location", "group": "locations", "name": "Финляндия · Хельсинки",
-     "flag": "fi", "host": "179.253.82.201", "port": 443},
     {"id": "nl", "kind": "location", "group": "locations", "name": "Нидерланды · Амстердам",
      "flag": "nl", "host": "87.58.201.121", "port": 443},
-    {"id": "kz", "kind": "location", "group": "locations", "name": "Казахстан · Актау",
-     "flag": "kz", "host": "79.183.193.149", "port": 443},
+    {"id": "lte", "kind": "location", "group": "locations", "name": "LTE-доступ",
+     "host": "ee-2.proliv-network.xyz", "port": 443},
     {"id": "bot", "kind": "service", "group": "services", "name": "Telegram-бот",
      "icon": "tg", "url": "http://127.0.0.1:8088/healthz"},
     {"id": "cabinet", "kind": "service", "group": "services", "name": "Личный кабинет",

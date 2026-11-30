@@ -27,19 +27,16 @@ CHEBURCHECK_URL = "https://cheburcheck.ru/api/v1/check"
 CHECK_TIMEOUT = aiohttp.ClientTimeout(total=15)
 
 CDN_TARGETS = (
-    ("de.proliv-network.xyz", "CDN de"),
-    ("ee.proliv-network.xyz", "CDN ee"),
+    ("ee-2.proliv-network.xyz", "LTE CDN"),
     ("api.proliv-network.xyz", "main api"),
 )
 
 # status.json locations carry no "host" - node IPs are static infra facts.
 NODE_IPS = {
-    "ee": "31.76.70.98",
-    "uk": "31.76.60.63",
+    "ee2": "163.245.52.213",
     "de": "13.143.192.49",
-    "fi": "179.253.82.201",
     "nl": "87.58.201.121",
-    "kz": "79.183.193.149",
+    "lte": "ee-2.proliv-network.xyz",
 }
 
 

@@ -1,8 +1,8 @@
 export type MessageKey = string
 
-export type CountryCode = 'de' | 'ee' | 'fi' | 'gb' | 'kz' | 'nl'
+export type CountryCode = 'de' | 'ee' | 'nl'
 
-export type LocationId = 'germany' | 'estonia' | 'finland' | 'united-kingdom' | 'netherlands' | 'kazakhstan'
+export type LocationId = 'germany' | 'estonia' | 'netherlands'
 
 export interface LocationRecord {
   id: LocationId

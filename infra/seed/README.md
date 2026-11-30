@@ -9,7 +9,7 @@
 
 | Файл | Куда попадает | Что задаёт |
 |------|---------------|-----------|
-| `tariffs.json` | `/app/data/tariffs.json` (volume `shop-data`) | каталог: 1 тариф `proliv` - 179 ₽/30 дн, 90/180/365 дн со скидкой, 500 ГБ/мес с переносом остатка до 150 ГБ (MONTH_ROLLING + `traffic_rollover_cap_gb`), устройства без лимита, топ-апы трафика |
+| `tariffs.json` | `/app/data/tariffs.json` (volume `shop-data`) | каталог: 1 тариф `proliv` - 99 ₽/30 дн, 90/180/365 дн со скидкой, безлимит на обычных локациях + LTE 150 ГБ/мес (MONTH_ROLLING), устройства без лимита, топ-апы трафика |
 | `locales-overrides.json` | `/app/data/locales-overrides.json` | тексты бота: приветствие, кнопки, реф-сообщения (ru+en) |
 | `settings.sql` | БД `app_setting_overrides` | `WEBAPP_TITLE`, `START_COMMAND_DESCRIPTION`, `WEBAPP_PRIMARY_COLOR=#7dd3fc`, `TRIAL_ENABLED=false`, `SUPPORT_LINK` и пр. |
 | `themes/proliv/` | `/app/data/themes/proliv/` (volume `shop-data`) | тема `proliv`: тёмная палитра лендинга (#0a0c0e/#13161a), радиусы 14/20, Manrope + Unbounded (Google Fonts подгружает сам SPA); `default:true` + `WEBAPP_DEFAULT_THEME=proliv` |
@@ -33,9 +33,8 @@ pwsh -File infra/seed/seed.ps1
   `GET /api/admin/panel/internal-squads`; редактор тарифов в админке умеет
   подгружать их списком.
 - `settings.sql` → `SUPPORT_LINK`: реальный канал/бот поддержки.
-- Цены финальные (утверждены 2026-10-26): `30/90/180/365` дн = `179/499/949/1799 ₽`,
-  топ-апы 100/500 ГБ = 99/299 ₽ (на проде подняты через админку, синхронизировано
-  2026-11-10); устройства - без лимита, докупки устройств нет.
+- Цены (обновлено 2026-11-30): `30/90/180/365` дн = `99/279/549/990 ₽`,
+  топ-апы 100/500 ГБ = 99/299 ₽; устройства - без лимита, докупки устройств нет.
 
 ## Что сид НЕ покрывает (только админка/руками)
 
